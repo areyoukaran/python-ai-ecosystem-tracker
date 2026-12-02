@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-02",
+  "releases": [
+    {
+      "package": "django",
+      "previous_version": "6.1.3",
+      "new_version": "6.1.4"
+    },
+    {
+      "package": "transformers",
+      "previous_version": "5.24.1",
+      "new_version": "5.25.0"
+    }
+  ]
+}
