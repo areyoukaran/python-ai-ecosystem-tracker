@@ -1,138 +1,138 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "summary": {
     "repositories_tracked": 8,
     "packages_tracked": 8,
-    "total_stars": 775146,
-    "total_forks": 198216,
-    "total_open_issues": 27640
+    "total_stars": 775560,
+    "total_forks": 198289,
+    "total_open_issues": 27734
   },
   "top_by_stars": [
     {
       "repository": "huggingface/transformers",
-      "stars": 169454
+      "stars": 169527
     },
     {
       "repository": "langchain-ai/langchain",
-      "stars": 150223
+      "stars": 150294
     },
     {
       "repository": "pytorch/pytorch",
-      "stars": 105825
+      "stars": 105904
     },
     {
       "repository": "fastapi/fastapi",
-      "stars": 105138
+      "stars": 105185
     },
     {
       "repository": "django/django",
-      "stars": 91851
+      "stars": 91894
     },
     {
       "repository": "scikit-learn/scikit-learn",
-      "stars": 68404
+      "stars": 68432
     },
     {
       "repository": "pandas-dev/pandas",
-      "stars": 50685
+      "stars": 50721
     },
     {
       "repository": "numpy/numpy",
-      "stars": 33566
+      "stars": 33603
     }
   ],
   "top_by_forks": [
     {
       "repository": "huggingface/transformers",
-      "forks": 35359
+      "forks": 35372
     },
     {
       "repository": "django/django",
-      "forks": 35009
+      "forks": 35014
     },
     {
       "repository": "pytorch/pytorch",
-      "forks": 30646
+      "forks": 30662
     },
     {
       "repository": "scikit-learn/scikit-learn",
-      "forks": 27733
+      "forks": 27741
     },
     {
       "repository": "langchain-ai/langchain",
-      "forks": 25217
+      "forks": 25219
     },
     {
       "repository": "pandas-dev/pandas",
-      "forks": 20742
+      "forks": 20762
     },
     {
       "repository": "numpy/numpy",
-      "forks": 13094
+      "forks": 13102
     },
     {
       "repository": "fastapi/fastapi",
-      "forks": 10416
+      "forks": 10417
     }
   ],
   "daily_growth": [
     {
-      "repository": "fastapi/fastapi",
-      "stars_change": 154,
+      "repository": "pytorch/pytorch",
+      "stars_change": 79,
       "forks_change": 16,
-      "issues_change": 13
+      "issues_change": 78
     },
     {
       "repository": "huggingface/transformers",
-      "stars_change": 146,
-      "forks_change": 35,
-      "issues_change": 62
+      "stars_change": 73,
+      "forks_change": 13,
+      "issues_change": -21
     },
     {
       "repository": "langchain-ai/langchain",
-      "stars_change": 135,
-      "forks_change": 32,
-      "issues_change": 21
+      "stars_change": 71,
+      "forks_change": 2,
+      "issues_change": 4
     },
     {
-      "repository": "pytorch/pytorch",
-      "stars_change": 133,
-      "forks_change": -3,
-      "issues_change": 80
+      "repository": "fastapi/fastapi",
+      "stars_change": 47,
+      "forks_change": 1,
+      "issues_change": -15
     },
     {
       "repository": "django/django",
-      "stars_change": 106,
-      "forks_change": -14,
-      "issues_change": 10
-    },
-    {
-      "repository": "scikit-learn/scikit-learn",
-      "stars_change": 64,
-      "forks_change": 22,
-      "issues_change": -12
+      "stars_change": 43,
+      "forks_change": 5,
+      "issues_change": 1
     },
     {
       "repository": "numpy/numpy",
-      "stars_change": 63,
-      "forks_change": 16,
-      "issues_change": -2
+      "stars_change": 37,
+      "forks_change": 8,
+      "issues_change": -7
     },
     {
       "repository": "pandas-dev/pandas",
-      "stars_change": 51,
-      "forks_change": 17,
-      "issues_change": -39
+      "stars_change": 36,
+      "forks_change": 20,
+      "issues_change": 57
+    },
+    {
+      "repository": "scikit-learn/scikit-learn",
+      "stars_change": 28,
+      "forks_change": 8,
+      "issues_change": -3
     }
   ],
   "package_versions": {
-    "django": "6.1.3",
+    "django": "6.1.4",
     "fastapi": "0.165.0",
     "flask": "3.1.3",
     "numpy": "2.5.5",
     "pandas": "3.1.2",
     "scikit-learn": "1.9.1",
     "torch": "2.15.0",
-    "transformers": "5.24.1"
+    "transformers": "5.25.0"
   }
 }
