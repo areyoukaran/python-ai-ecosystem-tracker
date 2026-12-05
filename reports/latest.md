@@ -1,4 +1,4 @@
-# Python AI Ecosystem Report — 2026-12-02
+# Python AI Ecosystem Report — 2026-12-05
 
 Automatically generated from the repository's daily ecosystem dataset.
 
@@ -40,14 +40,14 @@ Automatically generated from the repository's daily ecosystem dataset.
 
 | Repository | Stars | Forks | Issues |
 | --- | ---: | ---: | ---: |
-| pytorch/pytorch | +79 | +16 | +78 |
-| huggingface/transformers | +73 | +13 | -21 |
-| langchain-ai/langchain | +71 | +2 | +4 |
-| fastapi/fastapi | +47 | +1 | -15 |
-| django/django | +43 | +5 | +1 |
-| numpy/numpy | +37 | +8 | -7 |
-| pandas-dev/pandas | +36 | +20 | +57 |
-| scikit-learn/scikit-learn | +28 | +8 | -3 |
+| pytorch/pytorch | +0 | +0 | +0 |
+| huggingface/transformers | +0 | +0 | +0 |
+| fastapi/fastapi | +0 | +0 | +0 |
+| scikit-learn/scikit-learn | +0 | +0 | +0 |
+| pandas-dev/pandas | +0 | +0 | +0 |
+| numpy/numpy | +0 | +0 | +0 |
+| langchain-ai/langchain | +0 | +0 | +0 |
+| django/django | +0 | +0 | +0 |
 
 ## Tracked Python Package Versions
 
