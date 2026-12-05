@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-05",
   "summary": {
     "repositories_tracked": 8,
     "packages_tracked": 8,
@@ -78,51 +78,51 @@
   "daily_growth": [
     {
       "repository": "pytorch/pytorch",
-      "stars_change": 79,
-      "forks_change": 16,
-      "issues_change": 78
+      "stars_change": 0,
+      "forks_change": 0,
+      "issues_change": 0
     },
     {
       "repository": "huggingface/transformers",
-      "stars_change": 73,
-      "forks_change": 13,
-      "issues_change": -21
-    },
-    {
-      "repository": "langchain-ai/langchain",
-      "stars_change": 71,
-      "forks_change": 2,
-      "issues_change": 4
+      "stars_change": 0,
+      "forks_change": 0,
+      "issues_change": 0
     },
     {
       "repository": "fastapi/fastapi",
-      "stars_change": 47,
-      "forks_change": 1,
-      "issues_change": -15
-    },
-    {
-      "repository": "django/django",
-      "stars_change": 43,
-      "forks_change": 5,
-      "issues_change": 1
-    },
-    {
-      "repository": "numpy/numpy",
-      "stars_change": 37,
-      "forks_change": 8,
-      "issues_change": -7
-    },
-    {
-      "repository": "pandas-dev/pandas",
-      "stars_change": 36,
-      "forks_change": 20,
-      "issues_change": 57
+      "stars_change": 0,
+      "forks_change": 0,
+      "issues_change": 0
     },
     {
       "repository": "scikit-learn/scikit-learn",
-      "stars_change": 28,
-      "forks_change": 8,
-      "issues_change": -3
+      "stars_change": 0,
+      "forks_change": 0,
+      "issues_change": 0
+    },
+    {
+      "repository": "pandas-dev/pandas",
+      "stars_change": 0,
+      "forks_change": 0,
+      "issues_change": 0
+    },
+    {
+      "repository": "numpy/numpy",
+      "stars_change": 0,
+      "forks_change": 0,
+      "issues_change": 0
+    },
+    {
+      "repository": "langchain-ai/langchain",
+      "stars_change": 0,
+      "forks_change": 0,
+      "issues_change": 0
+    },
+    {
+      "repository": "django/django",
+      "stars_change": 0,
+      "forks_change": 0,
+      "issues_change": 0
     }
   ],
   "package_versions": {
