@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-08",
+  "releases": [
+    {
+      "package": "fastapi",
+      "previous_version": "0.165.0",
+      "new_version": "0.165.2"
+    },
+    {
+      "package": "transformers",
+      "previous_version": "5.25.0",
+      "new_version": "5.27.0"
+    }
+  ]
+}
