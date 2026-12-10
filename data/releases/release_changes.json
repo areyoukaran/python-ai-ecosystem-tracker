@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-10",
   "releases": [
     {
       "package": "fastapi",
-      "previous_version": "0.165.0",
-      "new_version": "0.165.2"
+      "previous_version": "0.165.2",
+      "new_version": "0.166.0"
     },
     {
-      "package": "transformers",
-      "previous_version": "5.25.0",
-      "new_version": "5.27.0"
+      "package": "scikit-learn",
+      "previous_version": "1.9.1",
+      "new_version": "1.10.0"
     }
   ]
 }
