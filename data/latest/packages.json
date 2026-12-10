@@ -37,8 +37,8 @@
     },
     {
       "name": "scikit-learn",
-      "version": "1.9.1",
-      "python_requires": ">=3.11"
+      "version": "1.10.0",
+      "python_requires": ">=3.12"
     }
   ]
 }
