@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-11",
+  "releases": [
+    {
+      "package": "fastapi",
+      "previous_version": "0.166.0",
+      "new_version": "0.167.0"
+    }
+  ]
+}
