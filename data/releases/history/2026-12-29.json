@@ -10,6 +10,11 @@
       "package": "numpy",
       "previous_version": "2.5.5",
       "new_version": "2.6.0"
+    },
+    {
+      "package": "fastapi",
+      "previous_version": "0.170.1",
+      "new_version": "0.170.4"
     }
   ]
 }
