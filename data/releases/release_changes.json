@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-29",
+  "releases": [
+    {
+      "package": "fastapi",
+      "previous_version": "0.168.5",
+      "new_version": "0.170.1"
+    },
+    {
+      "package": "numpy",
+      "previous_version": "2.5.5",
+      "new_version": "2.6.0"
+    }
+  ]
+}
