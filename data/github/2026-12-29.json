@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-29",
+  "repositories": [
+    {
+      "repository": "pytorch/pytorch",
+      "stars": 106531,
+      "forks": 30405,
+      "open_issues": 19940,
+      "watchers": 1839,
+      "updated_at": "2026-12-29T01:26:46Z"
+    },
+    {
+      "repository": "huggingface/transformers",
+      "stars": 170472,
+      "forks": 35649,
+      "open_issues": 1276,
+      "watchers": 1305,
+      "updated_at": "2026-12-29T01:31:23Z"
+    },
+    {
+      "repository": "fastapi/fastapi",
+      "stars": 105873,
+      "forks": 10385,
+      "open_issues": 38,
+      "watchers": 841,
+      "updated_at": "2026-12-29T01:51:29Z"
+    },
+    {
+      "repository": "scikit-learn/scikit-learn",
+      "stars": 68788,
+      "forks": 27865,
+      "open_issues": 2247,
+      "watchers": 2168,
+      "updated_at": "2026-12-29T01:33:01Z"
+    },
+    {
+      "repository": "pandas-dev/pandas",
+      "stars": 50998,
+      "forks": 20924,
+      "open_issues": 1774,
+      "watchers": 1189,
+      "updated_at": "2026-12-28T22:27:34Z"
+    },
+    {
+      "repository": "numpy/numpy",
+      "stars": 33797,
+      "forks": 13184,
+      "open_issues": 2252,
+      "watchers": 664,
+      "updated_at": "2026-12-28T21:42:18Z"
+    },
+    {
+      "repository": "langchain-ai/langchain",
+      "stars": 151305,
+      "forks": 25408,
+      "open_issues": 886,
+      "watchers": 988,
+      "updated_at": "2026-12-29T01:51:40Z"
+    },
+    {
+      "repository": "django/django",
+      "stars": 90420,
+      "forks": 34505,
+      "open_issues": 605,
+      "watchers": 2286,
+      "updated_at": "2026-12-29T01:27:45Z"
+    }
+  ]
+}
